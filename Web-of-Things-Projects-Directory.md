@@ -19,3 +19,11 @@ This is an open Wiki page so feel free to add your projects here (create a secti
 * [AutoWoT](http://code.google.com/p/autowot/) -- AutoWoT is a Java program that allows tech-savvy end-users and developers to rapidly and conveniently integrate smart devices into the Web of Things.
 
 * [ThngDroid](https://github.com/webofthings/ThngDroid) -- A REST client and extensible API wrapper for all Android devices.
+
+# Web of Things Free Online Services
+
+* [EVRYTHNG](https://www.evrythng.com/) -- A set of APIs to make products smarter and more connected.
+
+* [ThngSpeak](https://www.thingspeak.com/) -- A set of services to make devices such as the I/O Bridge communicate.
+
+
