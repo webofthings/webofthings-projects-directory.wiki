@@ -4,7 +4,7 @@ The first place to look for projects, code and coding peers is the <a href="http
 
 The next best place is this page, a listing of interesting open-source projects for the Web of Things
 
-This is an open Wiki page so feel free to add your projects here (create a section if there is none fitting!), as long as it deals with linking real-world objects to the Web using Web blueprints (e.g., REST) and is somewhat open-source!
+This is an open Wiki page so feel free to add your projects here (create a section if there is none fitting!), as long as it deals with linking real-world objects to the Web using Web blueprints (e.g., REST) and is somewhat open-source (or at the very least free to use!).
 
 # Smart Metering / Energy Related Projects
 
