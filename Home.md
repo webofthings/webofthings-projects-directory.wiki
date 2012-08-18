@@ -1,1 +1,20 @@
-Welcome to the webofthings-projects-directory wiki!
+Ideally, the Web of Things should be 10% bla bla and 90% coding/prototyping/making it happen!
+
+The first place to look for projects, code and coding peers is the <a href="https://github.com/webofthings">Web of Things forge</a> ;-)
+
+The next best place is this page, a listing of interesting open-source projects for the Web of Things
+
+This is an open Wiki page so feel free to add your projects here (create a section if there is none fitting!), as long as it deals with linking real-world objects to the Web using Web blueprints (e.g., REST) and is somewhat open-source!
+
+# Smart Metering / Energy Related Projects
+
+* [Webnergy / Energie Visible](http://code.google.com/p/webnergy/) -- A Java project for making Smart Meters accessible on the Web. | [Blog post](http://www.webofthings.org/2008/12/23/are-you-energy-efficient/)
+
+# Tagging of Everyday objects
+
+* [EPCIS Web Adapter](https://code.google.com/p/fosstrak/wiki/EpcisWebadapterGuide) -- Fosstrak module for making RFID tagged objects accessible through REST. | [Blog post](https://code.google.com/p/fosstrak/wiki/EpcisWebadapterGuide)
+
+# Tools for Web/REST Enabling Devices
+
+* [AutoWoT](http://code.google.com/p/autowot/) -- AutoWoT is a Java program that allows tech-savvy end-users and developers to rapidly and conveniently integrate smart devices into the Web of Things.
+
