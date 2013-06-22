@@ -20,6 +20,8 @@ This is an open Wiki page so feel free to add your projects here (create a secti
 
 * [ThngDroid](https://github.com/webofthings/ThngDroid) -- A REST client and extensible API wrapper for all Android devices.
 
+* [NearBus](http://nearbus.net) -- A simple REST Cloud Connector to control Arduino and others MCU from internet.
+
 # Web of Things Free Online Services
 
 * [EVRYTHNG](https://www.evrythng.com/) -- A set of APIs to make products smarter and more connected.
