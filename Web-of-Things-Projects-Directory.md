@@ -22,6 +22,9 @@ This is an open Wiki page so feel free to add your projects here (create a secti
 
 * [NearBus](http://nearbus.net) -- A simple REST Cloud Connector to control Arduino and others MCU from internet.
 
+* [HomeWeb](https://github.com/andreaskami/homeweb) -- An application framework for smart homes, built using Web principles and REST. Allows reliable and efficient management of sensor devices and actuators (e.g. Telosb, micaz sensor motes).
+
+
 # Web of Things Free Online Services
 
 * [EVRYTHNG](https://www.evrythng.com/) -- A set of APIs to make products smarter and more connected.
