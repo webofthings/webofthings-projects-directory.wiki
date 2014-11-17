@@ -14,6 +14,10 @@ This is an open Wiki page so feel free to add your projects here (create a secti
 
 * [EPCIS Web Adapter](https://code.google.com/p/fosstrak/wiki/EpcisWebadapterGuide) -- Fosstrak module for making RFID tagged objects accessible through REST. | [Blog post](https://code.google.com/p/fosstrak/wiki/EpcisWebadapterGuide)
 
+# Open-source middleware
+
+* [Kaa IoT platform](http://www.kaaproject.org) -- An Apache 2.0 licensed middleware platform for creating, managing, and integrating smart products
+
 # Tools for Web/REST Enabling Devices
 
 * [AutoWoT](http://code.google.com/p/autowot/) -- AutoWoT is a Java program that allows tech-savvy end-users and developers to rapidly and conveniently integrate smart devices into the Web of Things.
