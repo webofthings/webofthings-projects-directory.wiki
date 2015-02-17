@@ -16,6 +16,8 @@ This is an open Wiki page so feel free to add your projects here (create a secti
 
 # Open-source middleware
 
+* [Zetta] (http://www.zettajs.org/) -- The API-first open-source Internet of Things platform
+
 * [Kaa IoT platform](http://www.kaaproject.org) -- An Apache 2.0 licensed middleware platform for creating, managing, and integrating smart products
 
 # Tools for Web/REST Enabling Devices
@@ -34,5 +36,7 @@ This is an open Wiki page so feel free to add your projects here (create a secti
 * [EVRYTHNG](https://www.evrythng.com/) -- A set of APIs to make products smarter and more connected.
 
 * [ThngSpeak](https://www.thingspeak.com/) -- A set of services to make devices such as the I/O Bridge communicate.
+
+
 
 
